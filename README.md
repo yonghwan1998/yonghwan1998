@@ -38,7 +38,7 @@ Java · Spring 기반의 웹 서비스를 개발하고 운영합니다.<br />
 | Project | What I built & improved |
 | :--- | :--- |
 | **[☂️ USAN · 우리 동네 부동산](https://github.com/yonghwan1998/usan-boot-web)**<br /><sub>개인 프로젝트 · 1인 개발 및 운영</sub> | 지도 기반 중개사 탐색, 매물 관리·발송, 소셜 로그인, 크레딧·결제 구현.<br />결제 상태와 복구 경로를 설계하고, Excel 적재 시 메모리 부족을 파일 분할·SAX 파싱·청크 저장으로 개선.<br /><sub>Java · Spring Boot · JPA · MySQL · Spring Batch · AWS</sub> |
-| **☕ lattae · 주식 뉴스 & AI 숏폼**<br /><sub>SSAFY 팀 프로젝트 · 피드·추천·AI 숏폼 담당</sub> | 급등락 관련 뉴스·공시를 연결하는 서비스에서 피드·추천과 로컬 LLM 기반 숏폼 생성을 담당.<br />Qwen3 4B 프롬프트 최적화로 스크립트 생성 **14.56초 → 4.76초**, 생성 실패율 **60% → 20%**로 개선.<br /><sub>Java · Spring Boot · Python · Ollama · Qwen3</sub> |
+| **☕ lattae · 주식 뉴스 & AI 숏폼**<br /><sub>SSAFY 팀 프로젝트 · 피드·추천·AI 숏폼 담당</sub> | 급등락 관련 뉴스·공시를 연결하는 서비스에서 피드·추천과 로컬 LLM 기반 숏폼 생성을 담당.<br />Qwen3 4B 프롬프트 최적화로 스크립트 생성 **14.56초 → 4.76초**, 생성 실패율 <strong>60% → 20%</strong>로 개선.<br /><sub>Java · Spring Boot · Python · Ollama · Qwen3</sub> |
 | **[🧩 Algorithm](https://github.com/yonghwan1998/Algorithm)**<br /><sub>문제 풀이 기록</sub> | 자료구조와 알고리즘을 꾸준히 학습하고 풀이를 기록합니다. |
 | **[⏱️ Study timer](https://github.com/yonghwan1998/python-algorithm-study-timer)**<br /><sub>학습을 위한 작은 도구</sub> | 알고리즘 학습에 사용하는 Python 타이머 프로젝트입니다. |
 
