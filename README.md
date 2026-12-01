@@ -87,10 +87,10 @@ SSAFY 데이터 트랙에서 배치·스트림 처리와 검색을 실습하며,
 <tr><th width="50%">GitHub Stats</th><th width="50%">Languages</th></tr>
 <tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github" width="100%" alt="yonghwan1998 GitHub 통계" /></picture></td><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github" width="100%" alt="저장소 주 언어별 분포" /></picture></td></tr>
 <tr><th>Baekjoon</th><th>Programmers</th></tr>
-<tr><td align="center"><a href="https://acmicpc.net/user/yongss"><img src="./assets/profile/baekjoon.svg" width="100%" alt="백준 yongss: 풀이 11개, 제출 16회, 순위 325691위. 2026년 12월 2일 확인" /></a></td><td align="center"><img src="./assets/profile/programmers.svg" width="100%" alt="프로그래머스 yonghwan1998: 2026년 풀이 114개, 도전 122개, 활동 67일. 2026년 12월 2일 확인" /></td></tr>
+<tr><td align="center"><a href="https://acmicpc.net/user/yongss"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yongss" width="100%" alt="백준 yongss solved.ac 자동 갱신 배지" /></a></td><td align="center"><img src="https://api.programmers-badge.jh8459.com/badge/c01e898dee3b.svg" width="100%" alt="프로그래머스 yonghwan1998 자동 갱신 배지" /></td></tr>
 </table>
 
-<sub>GitHub 카드는 공개 활동을 조회합니다. Languages는 저장소 주 언어별 분포입니다.<br />알고리즘 카드는 2026.12.02 확인한 기록이며 자동 갱신되지 않습니다. 프로그래머스는 2026년 활동 기준입니다.</sub>
+<sub>GitHub는 공개 활동 기준이며, Languages는 저장소 주 언어별 분포입니다. 각 배지는 서비스의 갱신 주기에 따라 반영됩니다.</sub>
 
 <br />
 
