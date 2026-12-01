@@ -85,7 +85,7 @@ SSAFY 데이터 트랙에서 배치·스트림 처리와 검색을 실습하며,
 
 <table>
 <tr><th colspan="2">GitHub Stats</th></tr>
-<tr><td width="50%" align="center"><a href="https://github.com/yonghwan1998/github-stats-transparent"><img src="https://raw.githubusercontent.com/yonghwan1998/github-stats-transparent/main/generated/overview.svg" width="100%" alt="yongss의 GitHub 통계" /></a></td><td width="50%" align="center"><a href="https://github.com/yonghwan1998?tab=repositories"><img src="https://raw.githubusercontent.com/yonghwan1998/github-stats-transparent/main/generated/languages.svg" width="100%" alt="가장 많이 사용하는 언어는?" /></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://github.com/yonghwan1998/github-stats-transparent"><img src="https://raw.githubusercontent.com/yonghwan1998/github-stats-transparent/refs/heads/main/generated/overview.svg" width="100%" alt="yongss의 GitHub 통계" /></a></td><td width="50%" align="center"><a href="https://github.com/yonghwan1998?tab=repositories"><img src="https://raw.githubusercontent.com/yonghwan1998/github-stats-transparent/refs/heads/main/generated/languages.svg" width="100%" alt="가장 많이 사용하는 언어는?" /></a></td></tr>
 <tr><th>Baekjoon</th><th>Programmers</th></tr>
 <tr><td align="center"><a href="https://acmicpc.net/user/yongss"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yongss" width="100%" alt="백준 yongss solved.ac 자동 갱신 배지" /></a></td><td align="center"><img src="https://api.programmers-badge.jh8459.com/badge/c01e898dee3b.svg" width="100%" alt="프로그래머스 yonghwan1998 자동 갱신 배지" /></td></tr>
 </table>
