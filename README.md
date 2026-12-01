@@ -83,17 +83,6 @@ SSAFY 데이터 트랙에서 배치·스트림 처리와 검색을 실습하며,
 
 ## 05 · GitHub Stats & Algorithm
 
-### A · 한 줄 배치
-
-<table>
-<tr><th width="25%">GitHub Stats</th><th width="25%">Languages</th><th width="25%">Baekjoon</th><th width="25%">Programmers</th></tr>
-<tr><td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github" width="100%" alt="yonghwan1998 GitHub 통계" /></picture></td><td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github" width="100%" alt="저장소 주 언어별 분포" /></picture></td><td align="center" valign="middle"><a href="https://acmicpc.net/user/yongss"><img src="./assets/profile/baekjoon.svg" width="100%" alt="백준 yongss: 풀이 11개, 제출 16회, 순위 325691위. 2026년 12월 2일 확인" /></a></td><td align="center" valign="middle"><img src="./assets/profile/programmers.svg" width="100%" alt="프로그래머스 yonghwan1998: 2026년 풀이 114개, 도전 122개, 활동 67일. 2026년 12월 2일 확인" /></td></tr>
-</table>
-
-<br />
-
-### B · 두 줄 배치
-
 <table>
 <tr><th width="50%">GitHub Stats</th><th width="50%">Languages</th></tr>
 <tr><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yonghwan1998&amp;theme=github" width="100%" alt="yonghwan1998 GitHub 통계" /></picture></td><td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github_dark" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yonghwan1998&amp;theme=github" width="100%" alt="저장소 주 언어별 분포" /></picture></td></tr>
