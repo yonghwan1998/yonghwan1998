@@ -5,10 +5,10 @@
 
 <div align="center">
 
-### 업무의 흐름을 연결하고, 운영의 신뢰성을 높이는 개발자 방용환입니다.
+### 숲을 보는 시야로, 더 멀리 내다보는 개발자 방용환입니다.
 
-Java · Spring 기반의 웹 서비스를 개발하고 운영합니다.<br />
-공공기관 웹시스템과 부동산 CRM 경험을 바탕으로, 데이터 흐름과 실패 이후의 복구까지 고민합니다.
+개별 기능을 넘어 업무 규칙과 서비스 전체의 흐름을 이해합니다.<br />
+꾸준히 배우고 실제 동작으로 검증하며, 개발 이후의 유지보수와 운영까지 책임집니다.
 
 <a href="mailto:bbl737898@gmail.com"><img src="https://img.shields.io/badge/Email-2963DC?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 <a href="https://www.figma.com/design/fzHgFBtdJdxnK4Z7Qxq3AG/"><img src="https://img.shields.io/badge/Portfolio-7752BC?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Portfolio" /></a>
@@ -19,17 +19,17 @@ Java · Spring 기반의 웹 서비스를 개발하고 운영합니다.<br />
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/impact-dark.svg" />
-  <img src="./assets/profile/impact-light.svg" width="100%" alt="주요 경험: 조회 13초 → 3초, 로컬 LLM 스크립트 생성 14.56초 → 4.76초, USAN 1인 개발 및 AWS 운영" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/impact-dark.svg?v=strengths" />
+  <img src="./assets/profile/impact-light.svg?v=strengths" width="100%" alt="숲을 보는 시야: 업무 규칙과 화면·API·DB 흐름을 함께 이해 / 성장을 멈추지 않는 태도: 새로운 기술을 익히고 실제 동작으로 검증 / 책임감 있는 실행력: 기능 개발부터 유지보수·운영까지 수행" />
 </picture>
 
 <br />
 
 ## 01 · About me
 
-- **Backend** — 기존 코드와 업무 규칙을 분석하고, API·DB·화면을 하나의 흐름으로 연결합니다.
-- **Reliability** — 결제 알림 중복, 불확실한 취소 응답, 대량 데이터 처리 중 메모리 부족에 대응한 경험이 있습니다.
-- **Data & AI** — SSAFY에서 데이터 처리 기술을 학습하고, 로컬 LLM을 활용한 뉴스 숏폼 생성 기능을 개발했습니다.
+- **숲을 보는 시야** — 기능이 필요한 이유와 업무 규칙을 먼저 살피고, 화면·API·DB의 연결과 변경이 미칠 영향을 함께 고려합니다.
+- **성장을 멈추지 않는 태도** — 새로운 기술을 익히는 데서 그치지 않고, 프로젝트에 적용하고 결과를 확인하며 제 것으로 만듭니다.
+- **책임감 있는 실행력** — 구현 이후의 유지보수와 운영까지 살피고, 문제가 생기면 원인을 좁혀 해결과 개선으로 이어갑니다.
 
 <br />
 
@@ -40,7 +40,6 @@ Java · Spring 기반의 웹 서비스를 개발하고 운영합니다.<br />
 | **[☂️ USAN · 우리 동네 부동산](https://github.com/yonghwan1998/usan-boot-web)**<br /><sub>개인 프로젝트 · 1인 개발 및 운영</sub> | 지도 기반 중개사 탐색, 매물 관리·발송, 소셜 로그인, 크레딧·결제 구현.<br />결제 상태와 복구 경로를 설계하고, Excel 적재 시 메모리 부족을 파일 분할·SAX 파싱·청크 저장으로 개선.<br /><sub>Java · Spring Boot · JPA · MySQL · Spring Batch · AWS</sub> |
 | **☕ lattae · 주식 뉴스 & AI 숏폼**<br /><sub>SSAFY 팀 프로젝트 · 피드·추천·AI 숏폼 담당</sub> | 급등락 관련 뉴스·공시를 연결하는 서비스에서 피드·추천과 로컬 LLM 기반 숏폼 생성을 담당.<br />Qwen3 4B 프롬프트 최적화로 스크립트 생성 **14.56초 → 4.76초**, 생성 실패율 <strong>60% → 20%</strong>로 개선.<br /><sub>Java · Spring Boot · Python · Ollama · Qwen3</sub> |
 | **[🧩 Algorithm](https://github.com/yonghwan1998/Algorithm)**<br /><sub>문제 풀이 기록</sub> | 자료구조와 알고리즘을 꾸준히 학습하고 풀이를 기록합니다. |
-| **[⏱️ Study timer](https://github.com/yonghwan1998/python-algorithm-study-timer)**<br /><sub>학습을 위한 작은 도구</sub> | 알고리즘 학습에 사용하는 Python 타이머 프로젝트입니다. |
 
 <br />
 
@@ -85,6 +84,6 @@ SSAFY 데이터 트랙에서 배치·스트림 처리와 검색을 실습하며,
 ---
 
 <p align="center">
-  <b>문제를 이해하고, 흐름을 연결하고, 끝까지 개선합니다.</b><br />
+  <b>전체를 이해하고, 더 멀리 내다보며, 끝까지 실행합니다.</b><br />
   <sub>Thanks for visiting · <a href="mailto:bbl737898@gmail.com">bbl737898@gmail.com</a></sub>
 </p>
